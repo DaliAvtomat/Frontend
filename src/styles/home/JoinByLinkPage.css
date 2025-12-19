@@ -1,0 +1,274 @@
+/* styles/home/JoinByLinkPage.css */
+.join-by-link-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.join-container {
+  background: white;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  padding: 40px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  animation: slideUp 0.5s ease;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.join-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.join-header h1 {
+  margin: 0 0 10px;
+  color: #333;
+  font-size: 28px;
+}
+
+.join-page-loading {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.join-page-loading .spinner {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #667eea;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.join-error {
+  text-align: center;
+  padding: 30px 0;
+}
+
+.error-icon {
+  font-size: 60px;
+  margin-bottom: 20px;
+}
+
+.join-error h2 {
+  margin: 0 0 10px;
+  color: #c62828;
+}
+
+.join-error p {
+  color: #666;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.error-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.home-btn, .try-again-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.home-btn {
+  background: #667eea;
+  color: white;
+}
+
+.home-btn:hover {
+  background: #5a6fd8;
+}
+
+.try-again-btn {
+  background: #f5f5f5;
+  color: #333;
+}
+
+.try-again-btn:hover {
+  background: #e8e8e8;
+}
+
+.server-join-card {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.server-icon {
+  font-size: 64px;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+
+.server-join-card h2 {
+  margin: 0 0 25px;
+  color: #333;
+  font-size: 24px;
+}
+
+.server-details {
+  background: #f9f9f9;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.detail:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-weight: 500;
+  color: #666;
+  font-size: 14px;
+}
+
+.value {
+  color: #333;
+  font-weight: 500;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.status-collecting {
+  background: #e3f2fd;
+  color: #1976d2;
+}
+
+.status-watching {
+  background: #fff3e0;
+  color: #f57c00;
+}
+
+.status-reviewing {
+  background: #e8f5e9;
+  color: #388e3c;
+}
+
+.status-finished {
+  background: #f5f5f5;
+  color: #666;
+}
+
+.status-roulette {
+  background: #f3e5f5;
+  color: #7b1fa2;
+}
+
+.join-server-btn {
+  width: 100%;
+  padding: 15px;
+  background: #43b581;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-bottom: 15px;
+}
+
+.join-server-btn:hover:not(:disabled) {
+  background: #3ca374;
+}
+
+.join-server-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.closed-message {
+  color: #f44336;
+  text-align: center;
+  font-size: 14px;
+  margin: 0;
+}
+
+.join-footer {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.join-footer p {
+  color: #666;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.cancel-btn {
+  padding: 10px 20px;
+  background: #f5f5f5;
+  color: #333;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.cancel-btn:hover {
+  background: #e8e8e8;
+}
+
+/* Адаптивность */
+@media (max-width: 600px) {
+  .join-container {
+    padding: 30px 20px;
+  }
+  
+  .join-header h1 {
+    font-size: 24px;
+  }
+  
+  .error-actions {
+    flex-direction: column;
+  }
+  
+  .home-btn, .try-again-btn {
+    width: 100%;
+  }
+}

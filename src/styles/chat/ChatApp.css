@@ -1,0 +1,221 @@
+.chat-app {
+  display: flex;
+  height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background: #36393f;
+  position: relative;
+  overflow: hidden;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #36393f;
+  height: 100vh;
+  overflow: hidden;
+  margin-left: 0;
+  transition: margin-right 0.3s ease; /* Изменил на margin-right */
+}
+
+.content-area-with-sidebar {
+  display: flex;
+  height: calc(100vh - 60px);
+  gap: 0;
+  margin-top: 60px;
+  overflow: hidden; /* Добавить это */
+}
+.main-content-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  height: 100%;
+}
+
+.chat-header {
+  background: #36393f;
+  padding: 15px 20px;
+  border-bottom: 1px solid #40444b;
+  color: white;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  min-height: auto;
+  position: relative;
+  z-index: 100;
+}
+
+.chat-header-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.chat-header h2 {
+  margin: 0;
+  color: white;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.chat-header p {
+  margin: 4px 0 0 0;
+  color: #8e9297;
+  font-size: 0.9rem;
+}
+
+.start-event-btn {
+  background: #5865f2;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin: 0;
+}
+
+.start-event-btn:hover {
+  background: #4752c4;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(88, 101, 242, 0.3);
+}
+
+.welcome-message {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #8e9297;
+  text-align: center;
+  padding: 40px;
+}
+
+.welcome-message h2 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.welcome-message p {
+  font-size: 1rem;
+  opacity: 0.8;
+  margin-bottom: 8px;
+}
+
+.movie-watch-layout {
+  display: flex;
+  flex: 1;
+  gap: 20px;
+  padding: 0;
+  overflow: hidden;
+  height: calc(100vh - 60px); /* Фиксированная высота */
+  margin-top: 0; /* Убрали отрицательный margin */
+}
+.movie-player-container {
+  flex: 2;
+  min-height: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-sidebar {
+  flex: 1;
+  max-width: 400px;
+  background: #2f3136;
+  border-radius: 8px;
+  border: 1px solid #40444b;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  max-height: 100%;
+  margin-top: 0;
+}
+
+.admin-badge {
+  background: #5865f2;
+  color: white;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  margin-left: 8px;
+}
+
+.server-icon {
+  margin-right: 8px;
+}
+
+.backend-status-warning {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #ff6b6b;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.backend-status-warning:hover {
+  background-color: #ff5252;
+}
+
+/* УБИРАЕМ кнопку показа участников */
+.chat-header-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Скрываем кнопку участников */
+.show-users-btn {
+  display: none;
+}
+
+/* Адаптация контента при ховере на панель */
+.users-sidebar-handle:hover ~ .main-content,
+.users-sidebar:hover ~ .main-content {
+  margin-right: 280px;
+}
+
+/* Для макета просмотра фильма с чатом справа */
+@media (max-width: 1024px) {
+  .users-sidebar-handle:hover ~ .main-content,
+  .users-sidebar:hover ~ .main-content {
+    margin-right: 250px;
+  }
+  
+  .users-sidebar {
+    width: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .users-sidebar-handle:hover ~ .main-content,
+  .users-sidebar:hover ~ .main-content {
+    margin-right: 0;
+  }
+  
+  .movie-watch-layout {
+    flex-direction: column;
+  }
+  
+  .chat-sidebar {
+    max-width: none;
+    min-width: auto;
+  }
+}

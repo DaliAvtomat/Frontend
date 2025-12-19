@@ -1,0 +1,306 @@
+/* ChatInterface.css */
+.chat-interface {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #36393f;
+}
+
+/* Контейнер сообщений */
+.messages-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.messages {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  background: #36393f;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* Сообщения */
+.message {
+  display: flex;
+  gap: 15px;
+  padding: 6px 0;
+  color: white;
+}
+
+.message-avatar {
+  width: 40px;
+  height: 40px;
+  background: #5865f2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.message-content {
+  flex: 1;
+}
+
+.message-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.message-user {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: white;
+}
+
+.message-time {
+  color: #72767d;
+  font-size: 0.8rem;
+}
+
+.message-text {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  color: #dcddde;
+}
+
+/* Панель событий */
+.event-panel {
+  background: #2f3136;
+  border: 1px solid #40444b;
+  border-radius: 8px;
+  margin: 15px;
+  padding: 20px;
+  animation: slideUp 0.3s ease;
+}
+
+.event-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.event-header h3 {
+  color: white;
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.event-header p {
+  color: #b9bbbe;
+  font-size: 0.9rem;
+}
+
+.ready-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.ready-btn {
+  background: #3ba55c;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.ready-btn:hover {
+  background: #2d8b4a;
+}
+
+.ready-status {
+  text-align: center;
+  color: #3ba55c;
+}
+
+.ready-check {
+  font-weight: 600;
+  font-size: 1.1rem;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.admin-actions {
+  text-align: center;
+  padding: 15px;
+  background: #40444b;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.admin-actions p {
+  color: #b9bbbe;
+  margin-bottom: 10px;
+}
+
+.start-roulette-btn {
+  background: #5865f2;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.start-roulette-btn:hover {
+  background: #4752c4;
+}
+
+/* Поле ввода сообщения */
+.message-input {
+  padding: 15px;
+  background: #40444b;
+  display: flex;
+  gap: 12px;
+  border-top: 1px solid #40444b;
+  flex-shrink: 0;
+  min-height: 70px;
+  align-items: center;
+}
+
+.message-input input {
+  flex: 1;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #484c52;
+  color: white;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.9rem;
+}
+
+.message-input input::placeholder {
+  color: #8e9297;
+  font-size: 0.9rem;
+}
+
+.message-input input:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.message-input button {
+  padding: 12px 20px;
+  background: #5865f2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+
+.message-input button:hover {
+  background: #4752c4;
+}
+
+.message-input button:disabled {
+  background: #99a3ff;
+  cursor: not-allowed;
+}
+
+/* Анимации */
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Добавить в конец файла ChatInterface.css */
+
+/* Стили для компактного чата */
+.chat-interface.compact {
+  background: transparent;
+  border: none;
+  height: 100%;
+}
+
+.chat-interface.compact .messages-container {
+  flex: 1;
+  min-height: 0;
+}
+
+.chat-interface.compact .messages {
+  padding: 15px;
+  background: #36393f;
+  border-radius: 8px;
+}
+
+.chat-interface.compact .message-input {
+  background: #40444b;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+/* Бейдж администратора в сообщениях */
+.message-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.admin-badge {
+  background: #ed4245;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 0.6rem;
+  font-weight: 600;
+}
+/* styles/chat/ChatInterface.css - ДОБАВИТЬ ЭТИ СТИЛИ */
+.admin-hint {
+  font-size: 0.8rem;
+  color: #8e9297;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+.admin-actions {
+  text-align: center;
+  padding: 15px;
+  background: #40444b;
+  border-radius: 8px;
+  width: 100%;
+}
+
+.admin-actions p {
+  color: #b9bbbe;
+  margin-bottom: 10px;
+}
+
+.start-roulette-btn {
+  background: #5865f2;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  margin-bottom: 8px;
+}
+
+.start-roulette-btn:hover {
+  background: #4752c4;
+}

@@ -1,0 +1,184 @@
+.top-profile-panel {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #2f3136;
+  padding: 10px 20px;
+  border-bottom: 1px solid #40444b;
+  z-index: 1100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 60px;
+}
+
+.top-panel-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.top-panel-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.rated-movies-toggle {
+  background: none;
+  color: #b9bbbe;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rated-movies-toggle:hover {
+  background: #40444b;
+  color: white;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+  position: relative;
+  background: #40444b;
+}
+
+.user-profile:hover {
+  background: #484c52;
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  background: #5865f2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.user-profile:hover .user-avatar {
+  transform: scale(1.1);
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  text-align: left;
+}
+
+.username {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.user-status {
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #b9bbbe;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.status-online {
+  background: #3ba55c;
+}
+
+.status-offline {
+  background: #747f8d;
+}
+
+.status-idle {
+  background: #faa61a;
+}
+
+.status-dnd {
+  background: #ed4245;
+}
+
+.user-context-menu {
+  position: absolute;
+  top: 100%;
+  right: 0; /* Сдвигаем меню левее - прижимаем к правому краю */
+  background: #18191c;
+  border: 1px solid #202225;
+  border-radius: 8px;
+  padding: 8px 0;
+  min-width: 180px; /* Немного уменьшил ширину */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.6);
+  z-index: 1200;
+  font-size: 0.9rem;
+  margin-top: 5px;
+}
+
+.user-context-menu .menu-item {
+  padding: 12px 12px;
+  color: #b9bbbe;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.2s ease;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.user-context-menu .menu-item:hover {
+  background: #40444b;
+  color: white;
+}
+
+.user-context-menu .menu-item.divider {
+  padding: 0;
+  margin: 4px 0;
+  height: 1px;
+  background: #40444b;
+  cursor: default;
+}
+
+.user-context-menu .menu-item.logout {
+  color: #ed4245;
+}
+
+.user-context-menu .menu-item.logout:hover {
+  background: #ed4245;
+  color: white;
+}
+
+/* УБИРАЕМ секцию выбора статуса */
+.status-options,
+.menu-title {
+  display: none;
+}
+
+.role-badge {
+  margin-left: 5px;
+  font-size: 0.7rem;
+}

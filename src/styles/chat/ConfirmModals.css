@@ -1,0 +1,44 @@
+/* Специфичные стили для модальных окон подтверждения */
+.confirm-finish {
+  text-align: center;
+}
+
+.confirm-finish p {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.confirm-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+.confirm-btn {
+  background: #3ba55c;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.confirm-btn:hover {
+  background: #2d8b4a;
+}
+
+.cancel-btn {
+  background: #ed4245;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.cancel-btn:hover {
+  background: #c03537;
+}

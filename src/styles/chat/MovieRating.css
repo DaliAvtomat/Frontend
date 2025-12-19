@@ -1,0 +1,231 @@
+/* MovieRating.css */
+.movie-rating {
+  flex: 1;
+  padding: 20px;
+  background: #36393f;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.rating-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.rating-header h2 {
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+  color: white;
+}
+
+.rating-header p {
+  color: #b9bbbe;
+  font-size: 1rem;
+}
+
+/* Контейнер оценки */
+.rating-container {
+  background: #2f3136;
+  border-radius: 12px;
+  padding: 30px;
+  border: 1px solid #40444b;
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Рейтинг звездами */
+.stars-rating {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.stars-rating h3 {
+  color: white;
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.stars-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.star-btn {
+  background: none;
+  border: none;
+  font-size: 3rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  filter: grayscale(1) brightness(0.5);
+  transform: scale(1);
+}
+
+.star-btn:hover {
+  transform: scale(1.2);
+  filter: grayscale(0) brightness(1);
+}
+
+.star-btn.active {
+  filter: grayscale(0) brightness(1);
+  transform: scale(1.2);
+}
+
+.rating-text {
+  color: #faa61a;
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+/* Секция комментария */
+.comment-section {
+  margin-bottom: 30px;
+}
+
+.comment-section h3 {
+  color: white;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.comment-section textarea {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #40444b;
+  border-radius: 8px;
+  background: #36393f;
+  color: white;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.9rem;
+  resize: vertical;
+  min-height: 100px;
+}
+
+.comment-section textarea:focus {
+  outline: none;
+  border-color: #5865f2;
+}
+
+.comment-section textarea::placeholder {
+  color: #8e9297;
+}
+
+/* Кнопка отправки */
+.submit-rating {
+  text-align: center;
+}
+
+.submit-rating-btn {
+  background: #5865f2;
+  color: white;
+  border: none;
+  padding: 15px 40px;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-rating-btn:hover:not(:disabled) {
+  background: #4752c4;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(88, 101, 242, 0.4);
+}
+
+.submit-rating-btn:disabled {
+  background: #72767d;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Предварительный просмотр */
+.rating-preview {
+  background: #40444b;
+  border-radius: 8px;
+  padding: 20px;
+  margin-top: 20px;
+  border-left: 4px solid #faa61a;
+}
+
+.rating-preview h4 {
+  color: white;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.preview-stars {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.preview-comment {
+  border-top: 1px solid #484c52;
+  padding-top: 15px;
+}
+
+.preview-comment strong {
+  color: #b9bbbe;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.preview-comment p {
+  color: #dcddde;
+  line-height: 1.4;
+  margin: 0;
+}
+
+
+/* Анимации */
+@keyframes starPop {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+  100% {
+    transform: scale(1.2);
+  }
+}
+
+.star-btn.active {
+  animation: starPop 0.3s ease;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .rating-container,
+  .rating-stats {
+    padding: 20px;
+  }
+  
+  .stars-container {
+    gap: 5px;
+  }
+  
+  .star-btn {
+    font-size: 2.5rem;
+  }
+  
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  
+  .stat-item {
+    padding: 15px;
+  }
+  
+  .stat-value {
+    font-size: 1.5rem;
+  }
+}
